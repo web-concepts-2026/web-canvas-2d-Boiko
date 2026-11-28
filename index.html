@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drawing App</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <aside class="tools">
+      <button id="draw" class="active" title="Draw mode">D</button>
+      <button id="erase" title="Erase mode">E</button>
+      <button id="undo" title="Undo last operation">&#8634;</button>
+      <button id="clear" title="Clean the canvas">C</button>
+    </aside>
+
+    <main class="main">
+      <div class="options">
+        <label class="box size-box">
+          <span>min</span>
+          <input type="range" id="size" min="1" max="50" value="5">
+          <span>max</span>
+        </label>
+
+        <label class="box color-box">
+          <span>color</span>
+          <input type="color" id="color" value="#000000">
+        </label>
+      </div>
+
+      <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="canvas"></canvas>
+      </div>
+    </main>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

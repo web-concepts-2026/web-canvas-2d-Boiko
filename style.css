@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  gap: 10px;
+  height: 100vh;
+  padding: 10px;
+}
+
+.tools {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 80px;
+}
+
+.tools button {
+  height: 80px;
+  font-size: 30px;
+}
+
+.tools button.active {
+  background: #000;
+  color: #fff;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.options {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 80px;
+  padding: 0 15px;
+  border: 1px solid #000;
+}
+
+.size-box {
+  flex: 2;
+}
+
+.size-box input {
+  flex: 1;
+}
+
+.color-box {
+  flex: 1;
+  justify-content: space-between;
+}
+
+.canvas-wrap {
+  flex: 1;
+  min-height: 0;
+  border: 1px solid #000;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+}
